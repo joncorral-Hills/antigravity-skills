@@ -6804,6 +6804,15 @@
     "source": "unknown"
   },
   {
+    "id": "superdesign",
+    "path": "skills/superdesign",
+    "category": "uncategorized",
+    "name": "superdesign",
+    "description": "Design or redesign frontend UI, presentations, and graphics on the Superdesign canvas with leading AI models. Use for pages, flows, decks, design systems, components, posters, and marketing graphics.",
+    "risk": "safe",
+    "source": "https://github.com/superdesigndev/superdesign-skill"
+  },
+  {
     "id": "superpowers-lab",
     "path": "skills/superpowers-lab",
     "category": "uncategorized",

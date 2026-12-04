@@ -1,6 +1,6 @@
 {
   "generatedAt": "2026-02-08T00:00:00.000Z",
-  "total": 866,
+  "total": 867,
   "skills": [
     {
       "id": "3d-web-experience",
@@ -18865,6 +18865,30 @@
         "execution"
       ],
       "path": "skills/supabase-automation/SKILL.md"
+    },
+    {
+      "id": "superdesign",
+      "name": "superdesign",
+      "description": "Design or redesign frontend UI, presentations, and graphics on the Superdesign canvas with leading AI models. Use for pages, flows, decks, design systems, components, posters, and marketing graphics.",
+      "category": "data-ai",
+      "tags": [
+        "superdesign"
+      ],
+      "triggers": [
+        "superdesign",
+        "redesign",
+        "frontend",
+        "ui",
+        "presentations",
+        "graphics",
+        "canvas",
+        "leading",
+        "ai",
+        "models",
+        "pages",
+        "flows"
+      ],
+      "path": "skills/superdesign/SKILL.md"
     },
     {
       "id": "superpowers-lab",
