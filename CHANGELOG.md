@@ -7,6 +7,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [Unreleased]
+
+### Added
+
+- **New External Skill**: `superdesign` ([superdesigndev/superdesign-skill](https://github.com/superdesigndev/superdesign-skill))
+  - AI product design agent for UI, presentations, graphics, and design systems on the Superdesign canvas.
+  - Vendored with references (`INIT`, `SUPERDESIGN`, `PRESENTATION`, `GRAPHIC`, etc.) and MIT license.
+  - Related request path: legacy IDE extension fork [Pendia/SuperDesign-AI-Design-Agent](https://github.com/Pendia/SuperDesign-AI-Design-Agent).
+
+---
+
 ## [5.7.0] - 2026-02-18 - "Yandex Direct Audit"
 
 > **First agentic skill for the Russian PPC market, offering comprehensive Yandex Direct account auditing.**
