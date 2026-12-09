@@ -4014,6 +4014,15 @@
     "source": "unknown"
   },
   {
+    "id": "google-workspace-cli",
+    "path": "skills/google-workspace-cli",
+    "category": "uncategorized",
+    "name": "google-workspace-cli",
+    "description": "Connect agents to Google Workspace via official OAuth CLIs (gdrive/gdocs/gsheets/gslides/gcalendar or gwscli), not MCP. Use for install, auth, and Drive/Docs/Sheets/Slides/Calendar.",
+    "risk": "critical",
+    "source": "https://antigravity.google/docs/build-with-google.md; https://developers.google.com/workspace/guides/workspace-cli"
+  },
+  {
     "id": "googlesheets-automation",
     "path": "skills/googlesheets-automation",
     "category": "uncategorized",
