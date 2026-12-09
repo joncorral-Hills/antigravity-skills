@@ -102,13 +102,19 @@ curl -fsSL https://dl.google.com/workspace-cli/install.sh | bash
 iex ((New-Object Net.WebClient).DownloadString('https://dl.google.com/workspace-cli/install.ps1'))
 ```
 
-2. Configure OAuth (human completes browser consent; needs a Google Cloud project + desktop OAuth client). Quick path:
+2. Configure OAuth (human completes browser consent; needs a Google Cloud project + **Desktop** OAuth client marked for AI agent use). Quick path:
 
 ```bash
-gwscli auth setup
-gwscli auth login --bundle=readonly   # start least-privilege
+# Download client_secret.json from Google Cloud Console (Desktop app + AI agent), then:
+gwscli auth setup --oauth_client_file=/path/to/client_secret.json
+# Confirm on stdin when prompted (do not run setup headlessly — it blocks on confirmation).
+
+gwscli auth login drive --bundle=readonly   # least-privilege Drive read scopes
+# Or: gwscli auth login drive docs sheets slides calendar --bundle=readonly
 gwscli auth status
 ```
+
+Personal-mode shortcut for creating the client: [Google Cloud personal OAuth setup](https://console.cloud.google.com/auth/overview/personal?apis=ws,wsmcp,tasksmcp&clientType=desktop&isAgent=true).
 
 3. Install packaged agent skills into the harness skill folder:
 
