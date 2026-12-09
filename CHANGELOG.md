@@ -7,6 +7,24 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [Unreleased] - Google Workspace CLI
+
+> **Official OAuth CLI operating procedure for Drive, Docs, Sheets, Slides, and Calendar — not MCP.**
+
+### Added
+
+- **New Skill**: `google-workspace-cli`
+  - Path A (Antigravity plugins: `gdrive` / `gdocs` / `gsheets` / `gslides` / `gcalendar`) and Path B (`gwscli`) install guides.
+  - Per-CLI OAuth auth procedure, `readonly` vs `mutate` command shape, safety defaults, and troubleshooting.
+  - Explicitly distinct from existing Rube MCP Google automation skills.
+
+### Registry
+
+- **Total Skills**: 867.
+- **Generated Files**: Synced `skills_index.json`, `data/catalog.json`, `CATALOG.md`, and `README.md`.
+
+---
+
 ## [5.7.0] - 2026-02-18 - "Yandex Direct Audit"
 
 > **First agentic skill for the Russian PPC market, offering comprehensive Yandex Direct account auditing.**
